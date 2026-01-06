@@ -1,0 +1,11 @@
+[project]
+name = "nontouching"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bdd>=0.2",
+    "networkx>=3.6.1",
+    "python-sat>=1.8.dev17",
+]
